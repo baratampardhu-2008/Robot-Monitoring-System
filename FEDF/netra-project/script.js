@@ -79,4 +79,4 @@ function updateClock(){
     if(clock) clock.textContent = new Date().toLocaleTimeString();
 }
 updateClock();
-setInterval(updateClock,1000);a
+setInterval(updateClock,1000);
